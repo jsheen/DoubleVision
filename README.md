@@ -5,6 +5,10 @@ models, computer vision, world models) can be fed into clinical trials through d
 informative priors. The two worlds are largely separate: discovery teams know a lot about a
 molecule before it reaches patients, and trial design uses little of it.
 
+![DoubleVision: linking the drug discovery world with the clinical trial world](docs/overview.png)
+
+<sub>Source: `docs/src/overview.html`. Re-render with headless Chrome at 1600×900, scale factor 2.</sub>
+
 This repository is a map: of the pipeline from molecule to approved drug, of where each kind of
 evidence could enter it, and of how I might contribute to each part. The full research agenda,
 with references, is [`bridging-biology-and-trials.md`](bridging-biology-and-trials.md); a wider
