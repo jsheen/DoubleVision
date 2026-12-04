@@ -7,7 +7,8 @@ molecule before it reaches patients, and trial design uses little of it.
 
 This repository is a map: of the pipeline from molecule to approved drug, of where each kind of
 evidence could enter it, and of how I might contribute to each part. The full research agenda,
-with references, is [`bridging-biology-and-trials.md`](bridging-biology-and-trials.md).
+with references, is [`bridging-biology-and-trials.md`](bridging-biology-and-trials.md); a wider
+landscape of causal inference and AI is in [`causal-inference-and-ai.md`](causal-inference-and-ai.md).
 
 ## Where this sits: translational medicine
 
