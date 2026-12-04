@@ -12,10 +12,20 @@ with references, is [`bridging-biology-and-trials.md`](bridging-biology-and-tria
 ## Where this sits: translational medicine
 
 The field is **translational medicine**: the hand-off from discovery into the clinic. In industry
-it lives in early-development units, for example Roche's pRED and Genentech's gRED, alongside
-clinical pharmacology and model-informed drug development (MIDD). Those groups already do much of
-the surrounding work: biomarker strategy and patient selection, first-in-human studies, dose
-selection, and genetics as a yes/no or qualitative input to target choice.
+it lives in early-development units, alongside clinical pharmacology and model-informed drug
+development (MIDD). Roche, for example, has two, each taking molecules from discovery to about
+Phase 2 proof of concept before Roche's product development runs the late-stage trials:
+
+- **pRED (Pharma Research and Early Development)**, Roche's unit in Basel, works across oncology,
+  neuroscience, immunology, infectious diseases, ophthalmology, and cardiovascular, renal and
+  metabolic disease.
+- **gRED (Genentech Research and Early Development)**, Genentech's unit in South San Francisco,
+  works mainly in oncology, immunology, neuroscience, infectious diseases and ophthalmology, much
+  of it with antibody drugs, and runs large machine-learning efforts such as "lab in the loop".
+
+Those groups already do much of the surrounding work: biomarker strategy and patient selection,
+first-in-human studies, dose selection, and genetics as a yes/no or qualitative input to target
+choice.
 
 What I have not found in the published literature is the step this repository is about: turning
 pre-trial evidence into **calibrated, quantitative** inputs to Phase 2/3 design (a prior on the
